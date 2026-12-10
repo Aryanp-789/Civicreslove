@@ -1,139 +1,60 @@
-# 🌐 PublicEye – Smart Civic Issue Reporting Platform
+# PublicEye — Civic Issue Reporting Platform
 
-PublicEye is a full-stack MERN web application that enables citizens to report, track, and manage civic issues efficiently while allowing authorities to monitor and resolve complaints in a structured manner.
+PublicEye is a MERN-stack application for submitting, tracking, and managing civic complaints. It is designed around separate roles for citizens, officers, and administrators.
 
----
+## Key capabilities
 
-## 🚀 Features
+- Citizen registration and login
+- JWT-based authentication
+- Role-based access for Citizens, Officers, and Admins
+- Civic issue submission and tracking
+- Officer assignment and issue-status management
+- REST API communication between frontend and backend
 
-* 📝 **Complaint Management** – Users can register and track civic issues
-* 🔐 **Authentication & Authorization** – Secure JWT-based login system
-* 👥 **Role-Based Access** – Separate dashboards for Admin, Officer, and Citizen
-* 📊 **Status Tracking** – Real-time updates on complaint progress
-* ⚡ **RESTful APIs** – Efficient backend communication
-* 📱 **Responsive UI** – Works smoothly across all devices
+## Technology stack
 
----
+- **Frontend:** React, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Authentication:** JSON Web Tokens (JWT)
 
-## 🛠️ Tech Stack
+## Run locally
 
-**Frontend:**
-
-* React.js
-* Tailwind CSS
-
-**Backend:**
-
-* Node.js
-* Express.js
-
-**Database:**
-
-* MongoDB
-
-**Other:**
-
-* JWT Authentication
-* REST APIs
-
----
-
-## 📂 Project Structure
-
-```
-PublicEye/
-│
-├── client/        # Frontend (React)
-├── server/        # Backend (Node + Express)
-├── models/        # Database schemas
-├── routes/        # API routes
-└── controllers/   # Business logic
-```
-
----
-
-## ⚙️ Installation & Setup
-
-### 1. Clone the repository
+Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PublicEye.git
-cd PublicEye
+git clone https://github.com/Aryanp-789/Civicreslove.git
+cd Civicreslove
 ```
 
-### 2. Install dependencies
+Install dependencies in the frontend and backend folders, then use the scripts in each folder's `package.json` to start the application.
 
-#### For backend:
+## Environment configuration
 
-```bash
-cd server
-npm install
-```
+Configure the backend environment locally. The application may require values such as:
 
-#### For frontend:
-
-```bash
-cd client
-npm install
-```
-
----
-
-### 3. Run the project
-
-#### Start backend:
-
-```bash
-npm start
-```
-
-#### Start frontend:
-
-```bash
-npm start
-```
-
----
-
-## 🔑 Environment Variables
-
-Create a `.env` file in the server folder:
-
-```
-MONGO_URI=your_mongodb_connection
-JWT_SECRET=your_secret_key
+```env
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
 PORT=5000
 ```
 
----
+Use your own credentials and never commit secrets or `.env` files.
 
-## 📸 Screenshots
+## Suggested quality checks
 
-(Add your project screenshots here for better presentation)
+- Verify registration and login for each supported role.
+- Test authorization for citizen, officer, and admin routes.
+- Check issue creation, assignment, and status transitions.
+- Validate API success and error responses.
+- Test form validation and responsive layouts.
 
----
+## Future improvements
 
-## 🌍 Future Enhancements
+- Add screenshots and a verified live demo link.
+- Document API endpoints and role permissions.
+- Add automated API and UI tests.
 
-* 📍 Map-based complaint tracking
-* 🤖 AI-based issue classification
-* 🔔 Email/SMS notifications
-* 📊 Advanced analytics dashboard
+## Author
 
----
-
-## 👨‍💻 Author
-
-**Aryan Patil**
-
-* MERN Stack Developer
-
----
-
-## ⭐ Conclusion
-
-PublicEye aims to bridge the gap between citizens and authorities by providing a transparent and efficient platform for civic issue resolution.
-
----
-
-⭐ *If you like this project, consider giving it a star!*
+**Aryan Patil** · [GitHub](https://github.com/Aryanp-789)
